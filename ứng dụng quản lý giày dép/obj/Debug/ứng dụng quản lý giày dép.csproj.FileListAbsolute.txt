@@ -1,0 +1,32 @@
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.AssemblyReference.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng_dụng_quản_lý_giày_dép.Form1.resources
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng_dụng_quản_lý_giày_dép.Properties.Resources.resources
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.GenerateResource.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.CoreCompileInputs.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.exe.config
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.exe
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.pdb
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.exe
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.pdb
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.exe.config
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.exe
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.pdb
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.AssemblyReference.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.exe.config
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng_dụng_quản_lý_giày_dép.Form1.resources
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng_dụng_quản_lý_giày_dép.Properties.Resources.resources
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.GenerateResource.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.CoreCompileInputs.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.exe
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v2\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.pdb
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.exe.config
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.exe
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\bin\Debug\ứng dụng quản lý giày dép.pdb
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.AssemblyReference.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.exe.config
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng_dụng_quản_lý_giày_dép.Form1.resources
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng_dụng_quản_lý_giày_dép.Properties.Resources.resources
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.GenerateResource.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.csproj.CoreCompileInputs.cache
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.exe
+D:\Downloads\QuanLyShopGiayDep_QuanLyPro_Updated_v3(FINAL)\ứng dụng quản lý giày dép\ứng dụng quản lý giày dép\obj\Debug\ứng dụng quản lý giày dép.pdb

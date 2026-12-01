@@ -1,0 +1,5 @@
+QT01|Tất thể thao cao cổ|50|Đôi
+QT02|Dây giày phản quang cao cấp|35|Cặp
+QT03|Bình xịt vệ sinh giày Sneaker|20|Chai
+QT04|Túi rút đựng giày chống nước|40|Cái
+QT05|Đế lót giày khử mùi|25|Đôi
